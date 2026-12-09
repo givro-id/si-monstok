@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Si MonStok</title>
+  <link rel="icon" href=" https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxHXr4LwiTjiZUXtZO59eZclc1N9QvsFOZIkSnFQXQNNKmlmKAZDeraWsaKYQNr0Ri5F9MD3WS6Mw_QQbRaAPFR8Ra1_IICEIiWiVaCva3x4JU71JJvkr1F2_TJNnle7bgkgGfxWKgOicw/s320/logogivromultiteknewwm-BEFOREOPACITY.png" type="image/x-icon">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      overflow: hidden;
+      font-family: sans-serif;
+    }
+    .iframe-container {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+    .loader {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 1.2rem;
+      color: #666;
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+  <div class="iframe-container">
+    <div class="loader" id="loader">Loading app...</div>
+    <iframe 
+      src="https://script.google.com/macros/s/AKfycbxiE6ukKjqUy4foj_nVTguYtjGAKmWVIPXx_i74fVhR_7yrt5Rm7ZT0x6nya6UM6eDS/exec" 
+      title="Si MonStok – Sistem Monitoring Stok"
+      onload="document.getElementById('loader').style.display='none';"
+      allowfullscreen>
+    </iframe>
+  </div>
+</body>
+</html>
